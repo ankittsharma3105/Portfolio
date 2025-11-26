@@ -6,7 +6,7 @@ import reactjsLogo from './assets/tech_logo/REACT.png';
 import jsx from './assets/tech_logo/jsx.png';
 import tailwindcssLogo from './assets/tech_logo/tailwindcss.png';
 import bootstrapLogo from './assets/tech_logo/bootstrap.png';
-import mysqlLogo from './assets/tech_logo/MySql.jpg';
+import mysqlLogo from './assets/tech_logo/MySQL.jpg';
 import php from './assets/tech_logo/PHP.svg';
 import githubLogo from './assets/tech_logo/GitHub.png';
 import vscodeLogo from './assets/Tools/VS_code.jpg';
